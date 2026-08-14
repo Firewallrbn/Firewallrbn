@@ -8,7 +8,7 @@ I'm finishing my B.Sc. in Computer Engineering at **Universidad de La Sabana** (
 
 ### What I'm building
 
-**🐅 [tigriszone.com](https://tigriszone.com)** — Web platform where I own the whole thing, from data model to the last pixel. Probably the best example of what I mean by "full-stack."
+**🐅 [tigriszone.com](https://tigriszone.com)** — Web platform where I own the whole thing, from data model to the last pixel. 
 
 **📱 Mobile apps** — Cross-platform apps with React Native and Expo.
 
@@ -52,6 +52,6 @@ I'm finishing my B.Sc. in Computer Engineering at **Universidad de La Sabana** (
 
 ### Reach me
 
-🔗 [LinkedIn](https://linkedin.com/in/YOUR-URL) · 🌐 [Portfolio](https://YOUR-PORTFOLIO) · ✉️ your@email.com
+🔗 [LinkedIn](https://linkedin.com/in/YOUR-URL) · ✉️ jdcareborn@gmai.com
 
 *Open to collaborating on backend, architecture, or anything that involves building something from zero.*
