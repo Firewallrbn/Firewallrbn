@@ -24,7 +24,7 @@ I'm finishing my B.Sc. in Computer Engineering at **Universidad de La Sabana** (
 
 ### Tech I work with
 
-**Languages** — JavaScript · TypeScript · Python · SQL
+**Languages** — JavaScript · TypeScript · Python · Rust
 
 **Frontend** — React · React Native · Expo · Tailwind CSS
 
